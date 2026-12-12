@@ -131,3 +131,9 @@ python llm_eval.py --model <模型id> --combo A --tests T6 --concurrency 5
 python tests/mock_server.py 8765 &
 LLM_URL=http://127.0.0.1:8765 LLM_KEY=x python tests/llm_eval.py --model mock --tests T1,T2,T3,T4,T5,T6 --runs 2
 ```
+
+---
+
+## 授權
+
+[MIT](LICENSE)
